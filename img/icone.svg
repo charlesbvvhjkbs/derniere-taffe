@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+  <!-- Proposition B « Jour tenu » : le badge jaune coché sur cobalt, comme les jours de la bande des 7 jours. Dessin original. -->
+  <rect width="1024" height="1024" fill="#2747D6"/>
+  <circle cx="512" cy="512" r="300" fill="#F5B800"/>
+  <circle cx="512" cy="512" r="300" fill="none" stroke="#16181D" stroke-width="20"/>
+  <path d="M372 520 L474 622 L660 424" fill="none" stroke="#16181D" stroke-width="72" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
